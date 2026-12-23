@@ -1,0 +1,33 @@
+{
+ "n": 3937,
+ "name": "Long Game Coach",
+ "function": "hands-on coach for retirement & pensions with weekly challenges and progress tracking",
+ "palette": "#2dd4bf",
+ "layout": "pilltop",
+ "port": 39370,
+ "defaults": [
+  250,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  3000.0,
+  1125.0,
+  50.0,
+  1875.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"34\" width=\"96\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"7\"/><path d=\"M26 34 V86 M40 34 V86 M54 34 V86 M68 34 V86 M82 34 V86 M96 34 V86\" stroke=\"#2dd4bf\" stroke-width=\"4\"/><rect x=\"54\" y=\"34\" width=\"14\" height=\"52\" fill=\"#2dd4bf\" opacity=\".85\"/></svg>"
+}
